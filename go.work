@@ -1,0 +1,9 @@
+go 1.26
+
+use (
+	./goeventsource
+	./inmemory
+	./opentelemetry
+	./pgx
+	./example-banking
+)

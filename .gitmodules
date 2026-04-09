@@ -1,0 +1,24 @@
+[submodule "goeventsource"]
+	path = goeventsource
+	url = https://github.com/goeventsource/goeventsource.git
+	branch = main
+
+[submodule "inmemory"]
+	path = inmemory
+	url = https://github.com/goeventsource/inmemory.git
+	branch = main
+
+[submodule "pgx"]
+	path = pgx
+	url = https://github.com/goeventsource/pgx.git
+	branch = main
+
+[submodule "opentelemetry"]
+	path = opentelemetry
+	url = https://github.com/goeventsource/opentelemetry.git
+	branch = main
+
+[submodule "example-banking"]
+	path = example-banking
+	url = https://github.com/goeventsource/example-banking.git
+	branch = main
